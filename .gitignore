@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+
+# Yarn Berry artifacts (repo uses npm — do not commit if yarn was run locally)
+.pnp.cjs
+.pnp.loader.mjs
+.yarn/
+
+# Build output (built on npm install/publish via prepack)
+dist/
+
+# Example fixture tool caches / outputs (from local Gradle/Maven/Cargo/.NET runs)
+.gradle/
+examples/**/build/
+examples/**/target/
+examples/**/bin/
+examples/**/obj/
+
+# codefence local state (cache, debounce)
+.codefence/
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Logs and coverage
+*.log
+npm-debug.log*
+coverage/
+
+# OS
+.DS_Store
+Thumbs.db
